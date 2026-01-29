@@ -1,0 +1,14 @@
+{
+    "idf.pythonInstallPath": "/usr/bin/python3",
+    "files.associations": {
+        "mqtt_client.h": "c",
+        "stdint.h": "c",
+        "esp_log.h": "c",
+        "gpio.h": "c",
+        "can.h": "c",
+        "esp_system.h": "c",
+        "globals.h": "c",
+        "esp_wifi.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "disabled"
+}
